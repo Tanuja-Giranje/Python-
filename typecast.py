@@ -1,6 +1,6 @@
 #typecasting means the conversion of value one data type into another
 #string,int,boolean,float
-#explicit or emplicit
+#explicit or implicit
 
 b="name"
 a=10
