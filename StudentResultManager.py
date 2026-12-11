@@ -4,7 +4,7 @@ add a student,view,check result, exit"""
 
 student={}   #empty dictinary 
 while True:
-    print("_________Student manager_________")
+    print("_________Student Manager App_________")
     print("1.Add student")
     print("2.view student")
     print("3.check result")
